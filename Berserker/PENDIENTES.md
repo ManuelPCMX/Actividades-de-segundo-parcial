@@ -29,4 +29,4 @@ Este archivo separa lo que ya está preparado de las evidencias que requieren ac
 - [ ] Prototipo y exportaciones de diagramas a PNG/SVG.
 - [ ] Registro de liberación y diagrama CI/CD.
 - [ ] Subir a GitHub los PDF y XLSX que existen en el paquete ZIP; esta carga inicial contiene los documentos fuente Markdown.
-- [ ] Revisar el contenido del XLSX: actualmente registra 13 pruebas, no alcanza el mínimo de 10? (13 sí cumple); falta evidenciar automatización en CI, aceptación de usuario y vínculos de cambios con commits/PR reales.
+- [ ] Subir y revisar el XLSX de calidad que viene en el ZIP original. El registro contiene 13 casos de prueba, por lo que supera el mínimo de 10; todavía faltan evidencias de automatización CI, aceptación de usuario y vínculos de cambios con commits/PR reales.
